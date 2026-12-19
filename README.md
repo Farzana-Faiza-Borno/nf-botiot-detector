@@ -34,7 +34,7 @@ The test checks that `detector/preprocess.py` produces the same features as the 
 
 ## Deploy (free)
 
-Push to GitHub, then on https://share.streamlit.io choose the repo and `app.py`.
+https://nf-botiot-detector-awobqgtarxmwkkxjdxalwe.streamlit.app/
 
 ## Dataset
 
