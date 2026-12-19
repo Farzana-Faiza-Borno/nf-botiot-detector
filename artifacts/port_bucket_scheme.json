@@ -1,0 +1,13 @@
+{
+  "edges": [
+    0,
+    1024,
+    49152,
+    65536
+  ],
+  "labels": [
+    "well_known",
+    "registered",
+    "ephemeral"
+  ]
+}
