@@ -1,12 +1,12 @@
 # Team contributions
 
-| Member | Name | GitHub | Role |
+| Member | Name | Roll | Role |
 |--------|------|--------|------|
-| A | _Name 1_ | @username | Home page and detector page frame, balancing / ML part 1 / transformers notebooks, CI smoke test, deployment |
-| B | _Name 2_ | @username | Preprocessing, single-flow tab, preprocessing tests, tests workflow |
-| C | _Name 3_ | @username | Model integration, CSV tab, model results page, model tests, lint workflow |
+| A | Farzana Faiza Borno | 2203079 | Home page and detector page frame, balancing / ML part 1 / transformers notebooks, CI smoke test, deployment |
+| B | Annie Akter | 2203108 | Preprocessing, single-flow tab, preprocessing tests, tests workflow |
+| C | Ummey Rukaiya | 2203088 | Model integration, CSV tab, model results page, model tests, lint workflow |
 
-| | **A** (_Name 1_, @username) | **B** (_Name 2_, @username) | **C** (_Name 3_, @username) |
+| | **A** (2203079) | **B** (2203108) | **C** (2203088) |
 |---|---|---|---|
 | **Notebooks** | `02_data_balancing`, `03a_ml_models_part1`, `05_transformer_models` | `01_preprocessing` | `03b_ml_models_part2`, `04_dl_models` |
 | **App code** | `app.py`, `views/home.py`, `assets/hero.html`, `views/detector.py` (page frame, sidebar, tabs) | `components/single_flow.py` (Check one flow), `components/charts.py`, `styles.py` | `components/batch_csv.py` (Check many flows), `views/models.py` (Model results), `ui.py` |
